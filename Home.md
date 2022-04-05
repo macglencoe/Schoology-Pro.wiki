@@ -1,7 +1,6 @@
 <p align='center'>
     <img src='https://github.com/macglencoe/Schoology-Pro/blob/main/logo.png' alt='Logo'/>
 </p>
-<h2 align="center">Wiki</h2>
 <p align="center">Welcome to the ScPro Wiki!</p>
 
 ### New to the app?
