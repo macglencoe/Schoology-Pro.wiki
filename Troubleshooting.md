@@ -4,7 +4,7 @@
 <p align='center'>
     <b>Troubleshooting</b>
 
-[Return to Home](wiki/Home)
+[Return to Home](wiki)
 
 ### Index
 • [Incorrect Calculations](#incorrect-calculations)
