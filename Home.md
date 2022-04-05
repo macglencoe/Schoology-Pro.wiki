@@ -18,7 +18,7 @@ I would love to hear what you have in mind, and without a doubt I will implement
 
 ### Have a bug?
 
-First, visit the Troubleshooting page.
+First, visit the [Troubleshooting](wiki/Troubleshooting) page.
 
 If your problem is solved there, you can leave a comment on the Issue linked to that particular bug.
 
