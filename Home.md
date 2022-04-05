@@ -28,4 +28,4 @@ If not, please submit a new [Issue](https://github.com/macglencoe/Schoology-Stre
 
 Please include it in your report, if you can!
 
-If you're feeling tech-savvy, take a gander at the Exception Reference page.
+If you're feeling tech-savvy, take a gander at the [Exception Reference](wiki/Exception-Reference) page.
