@@ -11,7 +11,7 @@
 
 * #### Incorrect Calculations
 
-    It's possible that this is related to the Issue of [1-point assignments not being counted](issues/1)
+    It's possible that this is related to the Issue of [1-point assignments not being counted](https://github.com/macglencoe/Schoology-Pro/issues/1)
 
     If not related to that issue, this is likely a result of one or both of two things:
 
