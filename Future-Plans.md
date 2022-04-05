@@ -9,7 +9,3 @@
 
 None for now!
 
-### Bug Fixes
-
-1) [Doesn't count assignments with only 1 point max](https://github.com/macglencoe/Schoology-Pro/issues/1)
-
