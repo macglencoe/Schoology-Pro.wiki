@@ -29,7 +29,7 @@ This is caused when a user's session is saved while a button is being pressed.
 
 Thus, when the session is recovered, that button's key is set to `True` before the button is actually loaded, which causes an error.
 
-* ### requests.exceptions.HTTPError #1
+* ### HTTPError #1
 ```
 File "/home/appuser/venv/lib/python3.8/site-packages/streamlit/script_runner.py", line 430, in _run_script
     exec(code, module.__dict__)
@@ -46,3 +46,4 @@ File "/home/appuser/venv/lib/python3.8/site-packages/schoolopy/main.py", line 35
 File "/home/appuser/.conda/lib/python3.7/site-packages/requests/models.py", line 960, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 ```
+This is just a bad HTTP request. Try the action again, and it should work.
