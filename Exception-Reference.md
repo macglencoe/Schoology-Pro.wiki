@@ -28,3 +28,21 @@ The most common exception, and easiest to solve. Happens after a user's session 
 This is caused when a user's session is saved while a button is being pressed. 
 
 Thus, when the session is recovered, that button's key is set to `True` before the button is actually loaded, which causes an error.
+
+* ### requests.exceptions.HTTPError #1
+```
+File "/home/appuser/venv/lib/python3.8/site-packages/streamlit/script_runner.py", line 430, in _run_script
+    exec(code, module.__dict__)
+File "/app/schoology-pro/main.py", line 576, in <module>
+    overviewpage()
+File "/app/schoology-pro/main.py", line 69, in overviewpage
+    matches = scdata.loadcourse(st.session_state)
+File "/app/schoology-pro/schoologydata.py", line 108, in loadcourse
+    coursetitle = sc.get_section(c['section_id'])['section_title']
+File "/home/appuser/venv/lib/python3.8/site-packages/schoolopy/main.py", line 275, in get_section
+    return Section(self._get('sections/%s' % section_id))
+File "/home/appuser/venv/lib/python3.8/site-packages/schoolopy/main.py", line 35, in _get
+    response.raise_for_status()
+File "/home/appuser/.conda/lib/python3.7/site-packages/requests/models.py", line 960, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+```
