@@ -11,7 +11,7 @@ Check out the About page
 
 First, take a look at the Future Plans page.
 
-[internal link][Future-Plans]
+[internal link](wiki/Future-Plans)
 
 If your idea isn't there already, please [submit it](https://github.com/macglencoe/Schoology-Streamlit/issues)!
 
