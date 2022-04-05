@@ -9,9 +9,8 @@ Check out the About page
 
 ### Have an idea for a feature?
 
-First, take a look at the Future Plans page.
+First, take a look at the [Future Plans](wiki/Future-Plans) page.
 
-[internal link](wiki/Future-Plans)
 
 If your idea isn't there already, please [submit it](https://github.com/macglencoe/Schoology-Streamlit/issues)!
 
