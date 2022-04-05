@@ -5,6 +5,8 @@
     <b>Future Plans</b>
 </p>
 
+[Return to Home](Home)
+
 ### Features
 
 None for now!
