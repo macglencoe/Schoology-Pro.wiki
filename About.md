@@ -29,7 +29,7 @@ There are two methods for individual-assigment grading:
 
 **Point Average:**
 
-<img src='https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%5Cfg%7Bwhite%7D%5Cfrac%7Btotal%5C:of%5C:earned%5C:points%7D%7Btotal%5C:of%5C:max%5C:points%7D=grade%5Ctimes100=grade%25' alt='Point Average Formula'/>
+<img src='https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%5Cfg%7Bblack%7D%5Cfrac%7Btotal%5C:of%5C:earned%5C:points%7D%7Btotal%5C:of%5C:max%5C:points%7D=grade%5Ctimes100=grade%25' alt='Point Average Formula'/>
 
 *Example: A student has the following graded assignments in a Point Average category:*
 
@@ -39,17 +39,17 @@ There are two methods for individual-assigment grading:
 | Assignment 2 | 10 | 10 |
 | **Total**| **70** | **110** |
 
-<img src='https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%5Cfg%7Bwhite%7D%5Cfrac%7B70%7D%7B110%7D=0.6363%5Ctimes100=63.63%25' alt='Point Average Example'/>
+<img src='https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%5Cfg%7Bblack%7D%5Cfrac%7B70%7D%7B110%7D=0.6363%5Ctimes100=63.63%25' alt='Point Average Example'/>
 
 ---
 **Percent Average:**
 
-<img src='https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%5Cfg%7Bwhite%7D%5Cfrac%7Bsum%5C:of%5C:decimal%5C:scores%7D%7Bcount%5C:of%5C:grades%7D=grade%5Ctimes100=grade%25' alt='Percent Average Formula'/>
+<img src='https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%5Cfg%7Bblack%7D%5Cfrac%7Bsum%5C:of%5C:decimal%5C:scores%7D%7Bcount%5C:of%5C:grades%7D=grade%5Ctimes100=grade%25' alt='Percent Average Formula'/>
 
 *Example: A student has the following graded assignments in a Percent Average category*
 
 
-<img src='https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%5Cfg%7Bwhite%7DDecimal%5C:Score=%5Cfrac%7BEarned%5C:Points%7D%7BMax%5C:Points%7D' alt='Decimal Score Formula'/>
+<img src='https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%5Cfg%7Bblack%7DDecimal%5C:Score=%5Cfrac%7BEarned%5C:Points%7D%7BMax%5C:Points%7D' alt='Decimal Score Formula'/>
 
 | Assignment Name | Earned Points | Max Points | Decimal Score |
 |---|:---:|:---:|:---:|
@@ -57,7 +57,7 @@ There are two methods for individual-assigment grading:
 | Assignment 2 | 10 | 10 | 1.0 |
 | **Total** |-|-|**1.6**
 
-<img src='https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%5Cfg%7Bwhite%7D%5Cfrac%7B1.6%7D%7B2%7D=0.8%5Ctimes100=80%25' alt='Percent Average Example'/>
+<img src='https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%5Cfg%7Bblack%7D%5Cfrac%7B1.6%7D%7B2%7D=0.8%5Ctimes100=80%25' alt='Percent Average Example'/>
 
 ---
 
