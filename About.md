@@ -5,14 +5,6 @@
 <h2 align="center">Schoology Pro</h3>
 <h4 align="center">(ScPro)</h4>
 
-## Table of Contents
-- [About The Project](#about-the-project)
-    - [Built With](#built-with)
-    - [Grade Calculation Methods: An Explanation](#grade-calculation-methods-an-explanation)
-- [Getting Started](#getting-started)
-    - [Authorization with OAuth](#authorization-with-oauth)
-- [Bugs and Feature Requests](#bugs-and-feature-requests)
-
 ## About The Project
 Schoology is a web-based service responsible for accepting, calculating, storing, and displaying student grades. Although it is used by many schools, the interface and style of grade representation is far from intuitive.
 
