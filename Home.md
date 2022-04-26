@@ -5,7 +5,7 @@
 
 ### New to the app?
 
-Check out the About page
+Check out the [About](wiki/Future-Plans) page
 
 ### Have an idea for a feature?
 
