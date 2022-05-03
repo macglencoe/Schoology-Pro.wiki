@@ -6,7 +6,7 @@
 
 [Return to Home](Home)
 
-* ### schoologydata.UnauthorizedCacheToken
+* ### UnauthorizedCacheToken
 ```
 File "/home/appuser/venv/lib/python3.8/site-packages/streamlit/script_runner.py", line 430, in _run_script
     exec(code, module.__dict__)
@@ -19,6 +19,15 @@ File "/app/schoology-pro/schoologydata.py", line 419, in get_userstate
 ```
 This means that you've tried to log in previously and it either failed or was unauthorized, and the token was cached on your browser.
 In order to solve this, clear the cache for the Streamlit website in your browser settings.
+
+* ### InvalidQueryParamCourse *or* InvalidQueryParamPeriod
+```
+File "/home/appuser/venv/lib/python3.8/site-packages/streamlit/script_runner.py", line 430, in _run_script
+    exec(code, module.__dict__)
+File "/app/schoology-pro/main.py", line 844, in <module>
+    raise exceptions.InvalidQueryParamPeriod(per_id)
+```
+
 * ### StreamlitAPIException #1
 ```
    File "/home/appuser/venv/lib/python3.8/site-packages/streamlit/script_runner.py", line 430, in _run_script
