@@ -6,6 +6,19 @@
 
 [Return to Home](Home)
 
+* ### schoologydata.UnauthorizedCacheToken
+```
+File "/home/appuser/venv/lib/python3.8/site-packages/streamlit/script_runner.py", line 430, in _run_script
+    exec(code, module.__dict__)
+File "/app/schoology-pro/main.py", line 823, in <module>
+    login()
+File "/app/schoology-pro/main.py", line 81, in login
+    oldstate = scdata.get_userstate(st.session_state)
+File "/app/schoology-pro/schoologydata.py", line 419, in get_userstate
+    raise UnauthorizedCacheToken('Unauthorized token was retrieved from a browser-cached login attempt.')
+```
+This means that you've tried to log in previously and it either failed or was unauthorized, and the token was cached on your browser.
+In order to solve this, clear the cache for the Streamlit website in your browser settings.
 * ### StreamlitAPIException #1
 ```
    File "/home/appuser/venv/lib/python3.8/site-packages/streamlit/script_runner.py", line 430, in _run_script
@@ -46,4 +59,4 @@ File "/home/appuser/venv/lib/python3.8/site-packages/schoolopy/main.py", line 35
 File "/home/appuser/.conda/lib/python3.7/site-packages/requests/models.py", line 960, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 ```
-This is just a bad HTTP request. Try the action again, and it should work.
+This is just a bad HTTP request. Try the action again, and it should work. 
